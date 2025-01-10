@@ -1,0 +1,1 @@
+**🌟 Resume Make AI Agent** - Simplifying your job application process with AI! © 2025 Resume Make AI Agent. All rights reserved. Designed to empower professionals, one resume at a time.
