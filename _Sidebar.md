@@ -1,1 +1,1 @@
-## Sidebar
+**This AI agent is powered by CrewAI and designed to modify resumes as per job descriptions, creating ATS-friendly resumes.**
